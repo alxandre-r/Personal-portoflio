@@ -14,7 +14,7 @@ export const games: Game[] = [
   {
     slug: 'fogwar',
     title: 'FogWar',
-    cover: '/projects/fogwar/main-menu.png',
+    cover: '/projects/fogwar/night-raid.png',
     colorKey: 'cyan',
     itch: 'https://alexandrenotdev.itch.io/fogwar',
   },
