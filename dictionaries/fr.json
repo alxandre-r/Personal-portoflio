@@ -194,8 +194,26 @@
       },
       "title": "Mes",
       "title_highlight": "jeux",
-      "subtitle": "Les jeux que je développe sur mon temps libre, avec Unity et C#. Tous sont encore en développement.",
-      "cta": "Voir mes jeux"
+      "subtitle": "Les jeux que je développe sur mon temps libre. Tous sont encore en développement.",
+      "card": {
+        "title": "Mes jeux",
+        "description": "FogWar, CarGame et Finabulle : survie, rallye et aquarium, trois jeux développés sur mon temps libre.",
+        "cta": "Voir mes jeux"
+      },
+      "items": {
+        "fogwar": {
+          "description": "Un jeu de stratégie et de survie en pixel art. Le jour, on bâtit son village ; la nuit, on le défend contre les pillards qui sortent du brouillard.",
+          "availability": "Version de test pour Windows, à télécharger."
+        },
+        "cargame": {
+          "description": "Un jeu de rallye low poly, sur des îles dessinées par le code : championnats, balade libre, contre-la-montre et carte du jour.",
+          "availability": "Pas encore jouable : pas de version publique pour le moment."
+        },
+        "finabulle": {
+          "description": "Un jeu d'aquarium tout en douceur : on élève ses poissons, on décore ses bacs et on rend visite à ses voisins.",
+          "availability": "Bientôt jouable dans le navigateur."
+        }
+      }
     },
     "detail": {
       "back": "Retour aux projets",
@@ -234,14 +252,6 @@
       "fogwar": {
         "tagline": "Le jour, on bâtit. La nuit, on tient.",
         "shortDescription": "RTS de survie en 2D isométrique et pixel art, dans un monde médiéval généré procéduralement : bâtissez un village le jour, défendez-le la nuit face aux pillards qui sortent du brouillard."
-      },
-      "cargame": {
-        "tagline": "De la terre, de l'asphalte et des virages en travers.",
-        "shortDescription": "Jeu de rallye low poly pour Windows, sur des îles dessinées par le code : championnats, balade libre, contre-la-montre et carte du jour."
-      },
-      "finabulle": {
-        "tagline": "Un petit récif rien qu'à vous.",
-        "shortDescription": "Jeu d'aquarium en 2D, bientôt jouable dans le navigateur : élevez vos poissons, décorez vos bacs et rendez visite à vos voisins."
       }
     }
   },

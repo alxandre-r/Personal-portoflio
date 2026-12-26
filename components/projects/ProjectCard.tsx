@@ -1,7 +1,6 @@
 'use client'
 
 import Link from 'next/link'
-import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { Badge } from '@/components/ui/Badge'
 import { CompanyBadge } from '@/components/projects/CompanyBadge'
@@ -15,10 +14,9 @@ interface ProjectCardProps {
   lang: Locale
   categoryLabels: Dictionary['projects']['filters']
   t: Dictionary['projects']['card']
-  showCover?: boolean
 }
 
-export function ProjectCard({ project, lang, categoryLabels, t, showCover }: ProjectCardProps) {
+export function ProjectCard({ project, lang, categoryLabels, t }: ProjectCardProps) {
   const color = projectColors[project.colorKey]
   const isPersonal = project.personal
   const hasLiveApp = isPersonal && !!project.links?.demo
@@ -47,18 +45,6 @@ export function ProjectCard({ project, lang, categoryLabels, t, showCover }: Pro
         >
           {/* Color top bar */}
           <div className="h-1 w-full" style={{ background: color.topBar }} />
-
-          {showCover && project.cover && (
-            <div className="relative aspect-video">
-              <Image
-                src={project.cover}
-                alt=""
-                fill
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px"
-                className="object-cover"
-              />
-            </div>
-          )}
 
           {/* Content */}
           <div className="flex flex-col flex-grow p-5 gap-3">
@@ -112,7 +98,7 @@ export function ProjectCard({ project, lang, categoryLabels, t, showCover }: Pro
               className="flex items-center gap-1.5 text-sm font-medium group-hover:gap-2.5 transition-all"
               style={{ color: color.text }}
             >
-              {hasLiveApp ? t.cta_personal : t.cta_default}
+              {project.cta ?? (hasLiveApp ? t.cta_personal : t.cta_default)}
               <svg
                 width="14"
                 height="14"

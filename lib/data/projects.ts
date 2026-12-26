@@ -86,39 +86,9 @@ export const projects: Project[] = [
     status: 'in-development',
     links: { itch: 'https://alexandrenotdev.itch.io/fogwar' },
   },
-  {
-    slug: 'cargame',
-    title: 'CarGame',
-    colorKey: 'amber',
-    cover: '/projects/cargame/workshop.jpg',
-    shortDescription:
-      'Jeu de rallye low poly pour Windows, sur des îles dessinées par le code : championnats, balade libre, contre-la-montre et carte du jour.',
-    tagline: 'De la terre, de l\'asphalte et des virages en travers.',
-    techStack: ['Unity 6', 'C#', 'URP', 'Unity Gaming Services'],
-    category: 'game',
-    featured: false,
-    personal: true,
-    status: 'in-development',
-  },
-  {
-    slug: 'finabulle',
-    title: 'Finabulle',
-    colorKey: 'blue',
-    cover: '/projects/finabulle/reef.jpg',
-    shortDescription:
-      'Jeu d\'aquarium en 2D, bientôt jouable dans le navigateur : élevez vos poissons, décorez vos bacs et rendez visite à vos voisins.',
-    tagline: 'Un petit récif rien qu\'à vous.',
-    techStack: ['Unity 6', 'C#', '2D URP', 'WebGL', 'Unity Gaming Services', '.NET'],
-    category: 'game',
-    featured: false,
-    personal: true,
-    status: 'in-development',
-  },
 ]
 
 export const featuredProjects = projects.filter((p) => p.featured)
-
-export const games = projects.filter((p) => p.category === 'game')
 
 export function getProjectBySlug(slug: string): Project | undefined {
   return projects.find((p) => p.slug === slug)

@@ -4,9 +4,8 @@ import { getDictionary, isLocale, type Locale } from '@/lib/i18n'
 import { buildAlternates, buildOpenGraph } from '@/lib/metadata'
 import { PageTransition } from '@/components/layout/PageTransition'
 import { Button } from '@/components/ui/Button'
-import { ProjectsGrid } from '@/components/projects/ProjectsGrid'
-import { games } from '@/lib/data/projects'
-import { localizeProject } from '@/lib/data/localizeProject'
+import { GameBlock } from '@/components/projects/GameBlock'
+import { games } from '@/lib/data/games'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -27,7 +26,6 @@ export default async function GamesPage({ params }: Props) {
   if (!isLocale(lang)) notFound()
   const t = await getDictionary(lang as Locale)
   const { projects: p } = t
-  const localizedGames = games.map((project) => localizeProject(project, p.content))
 
   return (
     <PageTransition>
@@ -42,13 +40,11 @@ export default async function GamesPage({ params }: Props) {
             {p.detail.all_projects}
           </Button>
         </div>
-        <ProjectsGrid
-          projects={localizedGames}
-          categoryLabels={p.filters}
-          lang={lang as Locale}
-          cardT={p.card}
-          showCovers
-        />
+        <div className="flex flex-col gap-8">
+          {games.map((game) => (
+            <GameBlock key={game.slug} game={game} t={p} />
+          ))}
+        </div>
       </div>
     </PageTransition>
   )
