@@ -76,9 +76,12 @@ export function ProjectCard({ project, lang, categoryLabels, t }: ProjectCardPro
               <span style={{ color: color.text }}>{project.title}</span>
             </h3>
 
-            <p className="text-sm text-[var(--color-muted-foreground)] leading-relaxed line-clamp-2 flex-grow">
-              {project.shortDescription}
-            </p>
+            {/* The clamped text must not stretch itself, or a third line shows. */}
+            <div className="flex-grow">
+              <p className="text-sm text-[var(--color-muted-foreground)] leading-relaxed line-clamp-2">
+                {project.shortDescription}
+              </p>
+            </div>
 
             <div className="flex flex-wrap gap-1.5">
               {project.techStack.slice(0, 4).map((tech) => (
@@ -95,7 +98,7 @@ export function ProjectCard({ project, lang, categoryLabels, t }: ProjectCardPro
               className="flex items-center gap-1.5 text-sm font-medium group-hover:gap-2.5 transition-all"
               style={{ color: color.text }}
             >
-              {hasLiveApp ? t.cta_personal : t.cta_default}
+              {project.cta ?? (hasLiveApp ? t.cta_personal : t.cta_default)}
               <svg
                 width="14"
                 height="14"

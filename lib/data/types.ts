@@ -29,6 +29,8 @@ export interface Project {
   status: ProjectStatus
   cover?: string
   links?: ProjectLinks
+  /** Replaces the card's default call to action. */
+  cta?: string
 }
 
 export interface Skill {

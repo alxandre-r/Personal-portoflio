@@ -6,6 +6,7 @@ import { PageTransition } from '@/components/layout/PageTransition'
 import { ProjectsGrid } from '@/components/projects/ProjectsGrid'
 import { projects } from '@/lib/data/projects'
 import { localizeProject } from '@/lib/data/localizeProject'
+import type { Project } from '@/lib/data/types'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -26,7 +27,23 @@ export default async function ProjectsPage({ params }: Props) {
   if (!isLocale(lang)) notFound()
   const t = await getDictionary(lang as Locale)
   const { projects: p } = t
-  const localizedProjects = projects.map((project) => localizeProject(project, p.content))
+  // Games share a single card, which opens their own page (/projects/games).
+  const gamesCard: Project = {
+    slug: 'games',
+    title: p.games.card.title,
+    shortDescription: p.games.card.description,
+    cta: p.games.card.cta,
+    techStack: ['Unity 6', 'C#', 'URP'],
+    category: 'game',
+    colorKey: 'cyan',
+    featured: false,
+    personal: true,
+    status: 'in-development',
+  }
+  const localizedProjects = [
+    ...projects.filter((project) => project.category !== 'game').map((project) => localizeProject(project, p.content)),
+    gamesCard,
+  ]
 
   return (
     <PageTransition>

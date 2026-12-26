@@ -187,6 +187,34 @@
       "cta_personal": "Open the app",
       "cta_default": "View project"
     },
+    "games": {
+      "meta": {
+        "title": "Games",
+        "description": "The video games I build in my spare time with Unity: FogWar, CarGame and Finabulle."
+      },
+      "title": "My",
+      "title_highlight": "games",
+      "subtitle": "The games I build in my spare time. All of them are still in development.",
+      "card": {
+        "title": "My games",
+        "description": "FogWar, CarGame and Finabulle: survival, rally and aquarium, three games built in my spare time.",
+        "cta": "See my games"
+      },
+      "items": {
+        "fogwar": {
+          "description": "A pixel-art strategy and survival game. By day you build your village; by night you defend it against raiders coming out of the fog.",
+          "availability": "Test version for Windows, to download."
+        },
+        "cargame": {
+          "description": "A low-poly rally game set on islands drawn by code: championships, free roam, time trial and a map of the day.",
+          "availability": "Not playable yet: no public version for now."
+        },
+        "finabulle": {
+          "description": "A gentle aquarium game: raise your fish, decorate your tanks and visit your neighbours.",
+          "availability": "Soon playable in the browser."
+        }
+      }
+    },
     "detail": {
       "back": "Back to projects",
       "all_projects": "All projects",

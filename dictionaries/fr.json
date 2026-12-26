@@ -187,6 +187,34 @@
       "cta_personal": "Ouvrir l'application",
       "cta_default": "Voir le projet"
     },
+    "games": {
+      "meta": {
+        "title": "Jeux",
+        "description": "Les jeux vidéo que je développe sur mon temps libre avec Unity : FogWar, CarGame et Finabulle."
+      },
+      "title": "Mes",
+      "title_highlight": "jeux",
+      "subtitle": "Les jeux que je développe sur mon temps libre. Tous sont encore en développement.",
+      "card": {
+        "title": "Mes jeux",
+        "description": "FogWar, CarGame et Finabulle : survie, rallye et aquarium, trois jeux développés sur mon temps libre.",
+        "cta": "Voir mes jeux"
+      },
+      "items": {
+        "fogwar": {
+          "description": "Un jeu de stratégie et de survie en pixel art. Le jour, on bâtit son village ; la nuit, on le défend contre les pillards qui sortent du brouillard.",
+          "availability": "Version de test pour Windows, à télécharger."
+        },
+        "cargame": {
+          "description": "Un jeu de rallye low poly, sur des îles dessinées par le code : championnats, balade libre, contre-la-montre et carte du jour.",
+          "availability": "Pas encore jouable : pas de version publique pour le moment."
+        },
+        "finabulle": {
+          "description": "Un jeu d'aquarium tout en douceur : on élève ses poissons, on décore ses bacs et on rend visite à ses voisins.",
+          "availability": "Bientôt jouable dans le navigateur."
+        }
+      }
+    },
     "detail": {
       "back": "Retour aux projets",
       "all_projects": "Tous les projets",
