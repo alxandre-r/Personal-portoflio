@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { Badge } from '@/components/ui/Badge'
 import { CompanyBadge } from '@/components/projects/CompanyBadge'
@@ -14,9 +15,10 @@ interface ProjectCardProps {
   lang: Locale
   categoryLabels: Dictionary['projects']['filters']
   t: Dictionary['projects']['card']
+  showCover?: boolean
 }
 
-export function ProjectCard({ project, lang, categoryLabels, t }: ProjectCardProps) {
+export function ProjectCard({ project, lang, categoryLabels, t, showCover }: ProjectCardProps) {
   const color = projectColors[project.colorKey]
   const isPersonal = project.personal
   const hasLiveApp = isPersonal && !!project.links?.demo
@@ -45,6 +47,18 @@ export function ProjectCard({ project, lang, categoryLabels, t }: ProjectCardPro
         >
           {/* Color top bar */}
           <div className="h-1 w-full" style={{ background: color.topBar }} />
+
+          {showCover && project.cover && (
+            <div className="relative aspect-video">
+              <Image
+                src={project.cover}
+                alt=""
+                fill
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px"
+                className="object-cover"
+              />
+            </div>
+          )}
 
           {/* Content */}
           <div className="flex flex-col flex-grow p-5 gap-3">
@@ -76,9 +90,12 @@ export function ProjectCard({ project, lang, categoryLabels, t }: ProjectCardPro
               <span style={{ color: color.text }}>{project.title}</span>
             </h3>
 
-            <p className="text-sm text-[var(--color-muted-foreground)] leading-relaxed line-clamp-2 flex-grow">
-              {project.shortDescription}
-            </p>
+            {/* The clamped text must not stretch itself, or a third line shows. */}
+            <div className="flex-grow">
+              <p className="text-sm text-[var(--color-muted-foreground)] leading-relaxed line-clamp-2">
+                {project.shortDescription}
+              </p>
+            </div>
 
             <div className="flex flex-wrap gap-1.5">
               {project.techStack.slice(0, 4).map((tech) => (

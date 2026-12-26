@@ -187,6 +187,16 @@
       "cta_personal": "Ouvrir l'application",
       "cta_default": "Voir le projet"
     },
+    "games": {
+      "meta": {
+        "title": "Jeux",
+        "description": "Les jeux vidéo que je développe sur mon temps libre avec Unity : FogWar, CarGame et Finabulle."
+      },
+      "title": "Mes",
+      "title_highlight": "jeux",
+      "subtitle": "Les jeux que je développe sur mon temps libre, avec Unity et C#. Tous sont encore en développement.",
+      "cta": "Voir mes jeux"
+    },
     "detail": {
       "back": "Retour aux projets",
       "all_projects": "Tous les projets",
@@ -224,6 +234,14 @@
       "fogwar": {
         "tagline": "Le jour, on bâtit. La nuit, on tient.",
         "shortDescription": "RTS de survie en 2D isométrique et pixel art, dans un monde médiéval généré procéduralement : bâtissez un village le jour, défendez-le la nuit face aux pillards qui sortent du brouillard."
+      },
+      "cargame": {
+        "tagline": "De la terre, de l'asphalte et des virages en travers.",
+        "shortDescription": "Jeu de rallye low poly pour Windows, sur des îles dessinées par le code : championnats, balade libre, contre-la-montre et carte du jour."
+      },
+      "finabulle": {
+        "tagline": "Un petit récif rien qu'à vous.",
+        "shortDescription": "Jeu d'aquarium en 2D, bientôt jouable dans le navigateur : élevez vos poissons, décorez vos bacs et rendez visite à vos voisins."
       }
     }
   },

@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import { getDictionary, isLocale, type Locale } from '@/lib/i18n'
 import { buildAlternates, buildOpenGraph } from '@/lib/metadata'
 import { PageTransition } from '@/components/layout/PageTransition'
+import { Button } from '@/components/ui/Button'
 import { ProjectsGrid } from '@/components/projects/ProjectsGrid'
 import { projects } from '@/lib/data/projects'
 import { localizeProject } from '@/lib/data/localizeProject'
@@ -37,6 +38,9 @@ export default async function ProjectsPage({ params }: Props) {
             {p.title} <span className="gradient-text">{p.title_highlight}</span>
           </h1>
           <p className="text-[var(--color-muted-foreground)] max-w-xl text-lg">{p.subtitle}</p>
+          <Button href={`/${lang}/projects/games`} variant="outline" className="mt-6">
+            {p.games.cta}
+          </Button>
         </div>
         <ProjectsGrid
           projects={localizedProjects}

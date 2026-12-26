@@ -187,6 +187,16 @@
       "cta_personal": "Open the app",
       "cta_default": "View project"
     },
+    "games": {
+      "meta": {
+        "title": "Games",
+        "description": "The video games I build in my spare time with Unity: FogWar, CarGame and Finabulle."
+      },
+      "title": "My",
+      "title_highlight": "games",
+      "subtitle": "The games I build in my spare time, with Unity and C#. All of them are still in development.",
+      "cta": "See my games"
+    },
     "detail": {
       "back": "Back to projects",
       "all_projects": "All projects",
@@ -224,6 +234,14 @@
       "fogwar": {
         "tagline": "By day you build. By night you hold.",
         "shortDescription": "A 2D isometric pixel-art survival RTS in a procedurally generated medieval world: build a village by day, defend it at night against raiders coming out of the fog."
+      },
+      "cargame": {
+        "tagline": "Dirt, tarmac and sideways corners.",
+        "shortDescription": "A low-poly rally game for Windows, set on islands drawn by code: championships, free roam, time trial and a map of the day."
+      },
+      "finabulle": {
+        "tagline": "A little reef of your own.",
+        "shortDescription": "A 2D aquarium game, soon playable in the browser: raise your fish, decorate your tanks and visit your neighbours."
       }
     }
   },

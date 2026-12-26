@@ -1,0 +1,38 @@
+## Le pitch
+
+Finabulle est un **jeu d'aquarium** en 2D, tout en douceur, inspiré de *Happy Aquarium*. On adopte un premier poisson-clown, on le nourrit, on brosse les vitres, et le bac se remplit peu à peu : récif en eau de mer d'un côté, rivière en eau douce de l'autre.
+
+<Callout title="En développement">
+Projet personnel. Le jeu tourne déjà sous Windows et dans un navigateur, mais la version en ligne n'est pas encore ouverte : les commandes tactiles et la connexion sont en cours.
+</Callout>
+
+<Gallery>
+  <Figure
+    src="/projects/finabulle/river.jpg"
+    alt="Un bac d'eau douce : barbus tigres, crevettes, souche moussue, racines et rochers"
+    width={1184}
+    height={666}
+    caption="Un bac d'eau douce."
+  />
+  <Figure
+    src="/projects/finabulle/shop.jpg"
+    alt="La boutique, onglet décor : plantes, coraux, étoile de mer et conque à acheter avec des pièces"
+    width={1520}
+    height={855}
+    caption="La boutique et ses décors."
+  />
+</Gallery>
+
+## Ce qu'on y fait
+
+- **Élever** : 40 espèces, 20 d'eau de mer et 20 d'eau douce, qui grandissent si on les nourrit et se reproduisent, avec parfois une couleur rare.
+- **Décorer** : plantes, coraux, rochers et fonds à placer librement. Certains poissons sont plus heureux avec le bon décor.
+- **Jouer** : un mini-jeu de dressage et une chasse au trésor.
+- **Partager** : visiter le bac de ses voisins, les aider, leur offrir un cadeau et se comparer au classement de la semaine.
+
+## Sous le capot
+
+- **Unity 6 et C#**, avec des versions Windows et WebGL tirées du même projet.
+- **Des règles écrites une seule fois** : croissance, faim, économie et génétique sont dans un module C# sans aucune dépendance à Unity. Le jeu et le serveur exécutent le même code.
+- **Le serveur a le dernier mot** : chaque action est validée en ligne avec l'heure du serveur, donc avancer l'horloge de son PC ne sert à rien.
+- **Un rythme simulé** : un outil joue des semaines de partie avec plusieurs profils de joueurs, pour vérifier la progression à chaque changement de prix.

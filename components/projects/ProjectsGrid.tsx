@@ -11,9 +11,10 @@ interface ProjectsGridProps {
   categoryLabels: Dictionary['projects']['filters']
   lang: Locale
   cardT: Dictionary['projects']['card']
+  showCovers?: boolean
 }
 
-export function ProjectsGrid({ projects, categoryLabels, lang, cardT }: ProjectsGridProps) {
+export function ProjectsGrid({ projects, categoryLabels, lang, cardT, showCovers }: ProjectsGridProps) {
   return (
     <motion.div
       variants={staggerContainer}
@@ -28,6 +29,7 @@ export function ProjectsGrid({ projects, categoryLabels, lang, cardT }: Projects
           lang={lang}
           categoryLabels={categoryLabels}
           t={cardT}
+          showCover={showCovers}
         />
       ))}
     </motion.div>

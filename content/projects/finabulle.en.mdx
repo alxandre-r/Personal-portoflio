@@ -1,0 +1,38 @@
+## The pitch
+
+Finabulle is a gentle 2D **aquarium game** inspired by *Happy Aquarium*. You adopt a first clownfish, feed it, brush the glass, and the tank slowly fills up: a saltwater reef on one side, a freshwater river on the other.
+
+<Callout title="In development">
+A personal project. The game already runs on Windows and in a browser, but the online version is not open yet: touch controls and sign-in are in progress.
+</Callout>
+
+<Gallery>
+  <Figure
+    src="/projects/finabulle/river.jpg"
+    alt="A freshwater tank: tiger barbs, shrimps, a mossy log, roots and rocks"
+    width={1184}
+    height={666}
+    caption="A freshwater tank."
+  />
+  <Figure
+    src="/projects/finabulle/shop.jpg"
+    alt="The shop's decor tab, in French: plants, corals, a starfish and a conch to buy with coins"
+    width={1520}
+    height={855}
+    caption="The shop and its decor (the game is in French and English)."
+  />
+</Gallery>
+
+## What you do
+
+- **Raise**: 40 species, 20 saltwater and 20 freshwater, that grow when fed and breed, sometimes with a rare colour.
+- **Decorate**: plants, corals, rocks and backdrops to place freely. Some fish are happier with the right decor.
+- **Play**: a training mini-game and a treasure hunt.
+- **Share**: visit your neighbours' tanks, help them, send a gift and compare scores on the weekly leaderboard.
+
+## Under the hood
+
+- **Unity 6 and C#**, with Windows and WebGL versions from the same project.
+- **Rules written once**: growth, hunger, economy and genetics live in a C# module with no dependency on Unity. The game and the server run the same code.
+- **The server has the last word**: every action is validated online against the server's clock, so moving your PC's clock forward gains nothing.
+- **Simulated pacing**: a tool plays weeks of the game with several player profiles, to check progression after every price change.

@@ -1,0 +1,30 @@
+## Le pitch
+
+CarGame est un **jeu de rallye low poly** inspiré d'*art of rally*. Chaque île, sa route, ses forêts et ses villages sont **dessinés par le code**, et la conduite cherche à rester crédible : on prend les virages en travers, mais une glisse mal tenue finit en tête-à-queue.
+
+<Callout title="En développement">
+Projet personnel, pour Windows. Il n'y a pas encore de version publique à télécharger.
+</Callout>
+
+<Gallery>
+  <Figure src="/projects/cargame/autumn-valley.jpg" alt="Une piste en terre traverse un village au bord de la mer, au soleil couchant" width={1920} height={1080} caption="Vallée d'automne, sur terre." />
+  <Figure src="/projects/cargame/causses.jpg" alt="Une route asphaltée entre des prés dorés et des champs de lavande" width={1920} height={1080} caption="Plateau des Causses, sur asphalte." />
+  <Figure src="/projects/cargame/cols.jpg" alt="Une route de montagne serpente entre des sapins au-dessus de la mer" width={1920} height={1080} caption="Une île de balade libre, côté cols." />
+  <Figure src="/projects/cargame/vignoble.jpg" alt="Une piste en terre longe des rangs de vigne et des arbres rouges" width={1920} height={1080} caption="Une île de balade libre, côté vignoble." />
+</Gallery>
+
+## Les modes
+
+- **Championnats** : neuf championnats sur terre, asphalte ou les deux, contre 24 pilotes inventés. Le plus petit temps cumulé gagne.
+- **Balade libre** : l'île, l'heure, la météo et la voiture au choix.
+- **Contre-la-montre** : des portes à passer dans l'ordre, face à son propre record.
+- **Carte du jour** : la même route et la même voiture pour tout le monde, jusqu'à minuit UTC, avec un classement en ligne et les fantômes des autres joueurs.
+
+Entre deux courses, l'atelier permet de préparer et de repeindre ses voitures.
+
+## Sous le capot
+
+- **Unity 6 et C#**, avec URP pour le rendu.
+- **Une vraie chaîne de transmission** : le couple passe du moteur à l'embrayage, à la boîte, aux roues puis aux pneus. Le compte-tours affiche ce calcul, il n'est pas simulé à part.
+- **Des transferts de charge** : au freinage le nez plonge, l'arrière s'allège et la voiture pivote mieux. La pluie, la terre et l'herbe changent l'adhérence.
+- **Un moteur synthétisé** : le son suit le régime en continu, avec une voix propre à chaque voiture.
